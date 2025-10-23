@@ -1,0 +1,56 @@
+# Reset to before the large commit
+git reset --soft HEAD~1
+
+# Create a .gitignore file to exclude large files
+cat > .gitignore << 'EOF'
+# MuJoCo cache and models
+.mujoco/
+.mujoco/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Large data files
+*.h5
+*.pkl
+*.pickle
+*.joblib
+*.npz
+*.zip
+*.tar.gz
+
+# RL models and checkpoints
+rl_models/
+models/
+checkpoints/
+logs/
+runs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large datasets
+data/
+datasets/
+*.mp4
+*.avi
+*.mov
+EOF

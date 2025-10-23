@@ -1,0 +1,19 @@
+{
+  "simulation": {
+    "time_step": 0.002,
+    "fps": 60,
+    "max_duration": 30
+  },
+  "robot": {
+    "control_mode": "auto",
+    "swing_interval": 2.0
+  },
+  "ball": {
+    "initial_x_range": [-0.5, 0.5],
+    "initial_y_range": [-0.3, 0.3],
+    "initial_z": 0.5,
+    "initial_velocity_x_range": [1, 3],
+    "initial_velocity_y_range": [-1, 1],
+    "initial_velocity_z_range": [2, 4]
+  }
+}

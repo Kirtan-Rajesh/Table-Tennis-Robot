@@ -1,0 +1,66 @@
+Fri Oct 17 17:55:38 2025
+WARNING: Nan, Inf or huge value in QACC at DOF 6. The simulation is unstable. Time = 0.0120.
+
+Mon Oct 20 14:37:24 2025
+WARNING: Nan, Inf or huge value in QVEL at DOF 8. The simulation is unstable. Time = 0.0100.
+
+Mon Oct 20 14:54:44 2025
+WARNING: Nan, Inf or huge value in QVEL at DOF 8. The simulation is unstable. Time = 0.0100.
+
+Mon Oct 20 14:54:50 2025
+WARNING: Nan, Inf or huge value in QVEL at DOF 8. The simulation is unstable. Time = 0.0100.
+
+Mon Oct 20 15:02:33 2025
+WARNING: Nan, Inf or huge value in QVEL at DOF 8. The simulation is unstable. Time = 0.0100.
+
+Mon Oct 20 15:02:42 2025
+WARNING: Nan, Inf or huge value in QACC at DOF 8. The simulation is unstable. Time = 0.1420.
+
+Mon Oct 20 15:02:42 2025
+WARNING: Nan, Inf or huge value in QVEL at DOF 8. The simulation is unstable. Time = 0.0100.
+
+Mon Oct 20 15:11:18 2025
+WARNING: Nan, Inf or huge value in QVEL at DOF 8. The simulation is unstable. Time = 0.0100.
+
+Mon Oct 20 15:22:42 2025
+WARNING: Nan, Inf or huge value in QVEL at DOF 8. The simulation is unstable. Time = 0.0100.
+
+Mon Oct 20 15:23:36 2025
+WARNING: Nan, Inf or huge value in QVEL at DOF 8. The simulation is unstable. Time = 0.0100.
+
+Mon Oct 20 16:10:50 2025
+WARNING: Nan, Inf or huge value in QVEL at DOF 8. The simulation is unstable. Time = 0.0100.
+
+Mon Oct 20 16:10:52 2025
+WARNING: Nan, Inf or huge value in QPOS at DOF 7. The simulation is unstable. Time = 0.0060.
+
+Mon Oct 20 16:17:50 2025
+WARNING: Nan, Inf or huge value in QVEL at DOF 8. The simulation is unstable. Time = 0.0100.
+
+Mon Oct 20 16:17:52 2025
+WARNING: Nan, Inf or huge value in QPOS at DOF 7. The simulation is unstable. Time = 0.0060.
+
+Mon Oct 20 16:17:56 2025
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.0060.
+
+Mon Oct 20 16:17:56 2025
+WARNING: Nan, Inf or huge value in QPOS at DOF 7. The simulation is unstable. Time = 0.0060.
+
+Mon Oct 20 16:18:13 2025
+WARNING: Nan, Inf or huge value in QVEL at DOF 8. The simulation is unstable. Time = 0.0100.
+
+Mon Oct 20 16:18:15 2025
+WARNING: Nan, Inf or huge value in QPOS at DOF 7. The simulation is unstable. Time = 0.0060.
+
+Mon Oct 20 16:18:18 2025
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.0060.
+
+Mon Oct 20 16:18:18 2025
+WARNING: Nan, Inf or huge value in QPOS at DOF 7. The simulation is unstable. Time = 0.0060.
+
+Mon Oct 20 16:18:19 2025
+WARNING: Nan, Inf or huge value in QVEL at DOF 8. The simulation is unstable. Time = 0.0100.
+
+Mon Oct 20 16:18:19 2025
+WARNING: Nan, Inf or huge value in QVEL at DOF 8. The simulation is unstable. Time = 0.0100.
+
